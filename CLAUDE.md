@@ -62,7 +62,9 @@ workers.dev とプレビュー URL は `wrangler.jsonc` で閉じている。
 
 ## 定期実行
 
-以下の時間にcron triggerで実行：
+**定期実行は止めてある（#17。このリポジトリは段階的に閉じる）。** `wrangler.jsonc` の `triggers.crons` は空配列のまま残し、
+キーごと消さない（消すと、deploy が Cloudflare 側の cron の設定に触れなくなる）。Worker とダッシュボード、手動の `/post`・`/sheet` は
+動いている。このファイルの「cron」の記述は、次の時刻で定期実行を有効にしたときの動作を指す。
 
 | UTC | JST | 動作 |
 |-----|-----|------|

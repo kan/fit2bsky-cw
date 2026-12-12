@@ -74,7 +74,7 @@ Google Health API を叩いて当日（JST）の体重その他の測定デー�
 
 ## 定期実行
 
-cron trigger で次の時間に実行される。
+**2026-12-12 に停止した**（[#17](https://github.com/kan/fit2bsky-cw/issues/17)）。`wrangler.jsonc` の `triggers.crons` を空にしてある。止める前は、cron trigger で次の時間に実行していた。
 
 | UTC | JST | 動作 |
 |-----|-----|------|
